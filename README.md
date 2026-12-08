@@ -10,7 +10,7 @@ Explore official Statistics Sweden data for all 290 municipalities. The R Shiny 
 
 **[Automated Data Quality Toolkit](https://github.com/wynnie-yang/data-quality-toolkit)**
 
-Inspect CSV and Excel data in Streamlit. Review key violations and record-level findings, then export a quality report or a cleaned copy with a change log.
+Inspect CSV and Excel data in Streamlit. Review key violations and record-level findings, then export a quality report or a cleaned copy with a change log. [Try the live demo](https://wynnie-yang-data-quality-toolkit.streamlit.app/).
 
 ## Tools
 
